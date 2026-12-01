@@ -1,74 +1,359 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SimuVector-TIC | Proyecto Integrador</title>
-  <link rel="stylesheet" href="css/estilos.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimuVector-TIC | Proyecto Integrador</title>
+    <style>
+        /* --- VARIABLES Y DISEÑO GENERAL --- */
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --bg-color: #f4f6f9;
+            --text-color: #333;
+            --terminal-bg: #1e1e1e;
+            --terminal-green: #00ff00;
+            --terminal-blue: #569cd6;
+        }
+        html {
+            scroll-behavior: smooth; /* Deslizamiento suave al dar clic en las pestañas */
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- BARRA DE NAVEGACIÓN (PESTAÑAS) --- */
+        nav {
+            background-color: var(--primary-color);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: var(--secondary-color);
+        }
+
+        /* --- ENCABEZADO --- */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 5px solid var(--secondary-color);
+        }
+        header h1 { margin: 0; font-size: 2.5rem; }
+
+        /* --- CONTENIDO PRINCIPAL --- */
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        section {
+            background-color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            scroll-margin-top: 80px; /* Evita que el menú tape el título al bajar */
+        }
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        h3 { color: var(--primary-color); }
+        p, li { text-align: justify; }
+        code {
+            background-color: #edf2f7;
+            color: #d53f8c;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        /* --- TABLA DE INTEGRANTES --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            font-size: 0.95rem;
+        }
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        th { background-color: var(--primary-color); color: white; }
+        tr:nth-child(even) { background-color: #f8fafc; }
+        img {
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid var(--secondary-color);
+        }
+        a { color: var(--secondary-color); text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+
+        /* --- TABLAS DE PRUEBAS MANUALES --- */
+        .test-table th { background-color: var(--secondary-color); }
+        .test-table td { text-align: center; }
+
+        /* --- BLOQUES DE CÓDIGO (TERMINAL) --- */
+        .info-box {
+            background-color: #f0f4f8;
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px 20px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        .terminal {
+            background-color: var(--terminal-bg);
+            color: var(--terminal-green);
+            font-family: 'Courier New', Courier, monospace;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        .prompt { color: var(--terminal-blue); font-weight: bold; }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>SimuVector-TIC</h1>
-  </header>
 
-  <main>
-    <section id="titulo">
-      <h2>Título del proyecto</h2>
-      <!-- T03 -->
-    </section>
+    <!-- PESTAÑAS DE NAVEGACIÓN -->
+    <nav>
+        <a href="#titulo">Inicio</a>
+        <a href="#objetivo">Objetivo</a>
+        <a href="#problematica">Problemática</a>
+        <a href="#metodologia">Metodología</a>
+        <a href="#integrantes">Integrantes</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#doc-problema1">Doc. Módulo 1</a>
+        <a href="#doc-problema2">Doc. Módulo 2</a>
+        <a href="#conclusion">Conclusión</a>
+    </nav>
 
-    <section id="objetivo">
-      <h2>Objetivo</h2>
-      <!-- T03 -->
-    </section>
+    <header>
+        <h1>SimuVector-TIC</h1>
+        <p>Proyecto Integrador - Primer Semestre ITIC</p>
+    </header>
 
-    <section id="problematica">
-      <h2>Problemática</h2>
-      <!-- T03 -->
-    </section>
+    <main>
+        <!-- 1. TÍTULO -->
+        <section id="titulo">
+            <h2>Título del Proyecto</h2>
+            <p><strong>Programa de Cálculo Geométrico-Vectorial y Evaluador de Impuestos Tecnológicos mediante Operaciones Lógicas (SimuVector-TIC).</strong></p>
+            <p>Desarrollado para la asignatura de Fundamentos de Programación, integrando los conocimientos de Cálculo Diferencial, Matemáticas Discretas I, Taller de Ética, Fundamentos de Investigación e Introducción a las TIC's.</p>
+        </section>
 
-    <section id="metodologia">
-      <h2>Metodología</h2>
-      <!-- T04 --> 
-    <p>
-        El desarrollo del proyecto se organizó en cuatro etapas para resolver los dos módulos orientados a TIC (cálculo geométrico-vectorial y automatización de reglas tributarias), integrando los contenidos del primer semestre[cite: 4, 9, 10, 11]:
-      </p>
+        <!-- 2. OBJETIVO -->
+        <section id="objetivo">
+            <h2>Objetivo</h2>
+            <p>Desarrollar un software de consola en lenguaje Java donde se lleve a cabo la simulación de un sistema de cálculo geométrico-vectorial y un evaluador de impuestos tecnológicos, mediante la aplicación de fórmulas matemáticas para la distancia entre puntos, operaciones lógicas (AND, OR, NOT, XOR), tablas de verdad y estructuras de control selectivas (<code>if-else</code>), con la finalidad de automatizar la resolución de problemas reales de redes y reglas fiscales, fortaleciendo el pensamiento lógico-matemático y algorítmico.</p>
+        </section>
 
-      <h3>1. Análisis</h3>
-      <p>
-        Se definieron las entradas, salidas y restricciones de cada módulo antes de escribir código: en el módulo geométrico-vectorial se identificaron los puntos inicial y final para obtener incrementos y distancia mediante el teorema de Pitágoras[cite: 4, 10, 11], mientras que en el módulo financiero-lógico se formalizaron las proposiciones <code>p</code> y <code>q</code> (valores <code>1</code> y <code>0</code>) bajo la restricción de emplear únicamente variables y estructuras condicionales <code>if - else</code>, sin arreglos ni ciclos[cite: 10, 11].
-      </p>
+        <!-- 3. PROBLEMÁTICA -->
+        <section id="problematica">
+            <h2>Problemática</h2>
+            <p>En el contexto de las TIC, los estudiantes suelen aprender programación de forma aislada. Se identificaron dos problemas reales:</p>
+            <ul>
+                <li><strong>En redes y gráficos:</strong> Calcular la distancia exacta entre dos nodos (puntos) en un plano 2D de forma manual es propenso a errores.</li>
+                <li><strong>En comercio electrónico:</strong> Determinar manualmente si un comprador aplica para una exención de impuesto (0%), subsidio (8%) o tasa general (16%) basado en reglas fiscales lógicas, genera ineficiencia y falta de transparencia.</li>
+            </ul>
+        </section>
 
-      <h3>2. Programación</h3>
-      <p>
-        La lógica diseñada se codificó en Java dentro de <code>Problema1</code> y <code>Problema2</code>, utilizando <code>Scanner</code> para capturar los datos de entrada[cite: 12, 13], funciones matemáticas (<code>Math.sqrt</code> y <code>Math.pow</code>) para el cálculo de distancia[cite: 12], y condicionales junto con operadores lógicos para validar entradas y determinar la tasa correspondiente (<code>0%</code>, <code>8%</code> o <code>16%</code>)[cite: 10, 13].
-      </p>
+        <!-- 4. METODOLOGÍA -->
+        <section id="metodologia">
+            <h2>Metodología (6 D's)</h2>
+            <p>El desarrollo del proyecto se organizó aplicando el modelo de resolución de problemas de las 6 D's, integrando los contenidos del primer semestre:</p>
+            <h3>1D Descubrir y 2D Diseñar (Análisis)</h3>
+            <p>Se definieron las entradas, salidas y restricciones de cada módulo. En el geométrico se identificaron los puntos P1 y P2 para obtener incrementos y distancia mediante Pitágoras. En el financiero se formalizaron las proposiciones <code>p</code> y <code>q</code> (valores 1 y 0) bajo la restricción de usar solo variables y condicionales <code>if-else</code>.</p>
+            <h3>3D Desarrollar (Programación)</h3>
+            <p>La lógica se codificó en Java dentro de <code>Problema1</code> y <code>Problema2</code>. Se utilizó <code>Scanner</code> para capturar datos, funciones matemáticas (<code>Math.sqrt</code> y <code>Math.pow</code>) para el vector, y condicionales para validar entradas y determinar la tasa.</p>
+            <h3>4D Depurar y 5D Desplegar (Pruebas)</h3>
+            <p>Se compilaron y ejecutaron ambos programas contrastando los resultados en consola con los valores esperados. Se probaron combinaciones de coordenadas negativas, decimales y valores lógicos inválidos para detectar y corregir errores.</p>
+            <h3>6D Documentar (Colaboración)</h3>
+            <p>El trabajo se coordinó mediante Git y GitHub, repartiendo responsabilidades y trabajando en ramas separadas para mantener el orden en el código, la documentación y la presentación del equipo.</p>
+        </section>
 
-      <h3>3. Pruebas</h3>
-      <p>
-        Se compilaron y ejecutaron ambos programas contrastando los resultados obtenidos en consola con los valores esperados según las reglas de cada módulo, revisando distintas combinaciones de coordenadas y de valores lógicos (<code>1</code>, <code>0</code> y entradas inválidas) para detectar y corregir errores[cite: 4, 10, 11, 12, 13].
-      </p>
+        <!-- 5. INTEGRANTES -->
+        <section id="integrantes">
+            <h2>Integrantes del Equipo</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Foto</th>
+                        <th>Nombre</th>
+                        <th>Matrícula</th>
+                        <th>Correo Institucional</th>
+                        <th>Página Personal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="img/Cesar.jpeg" alt="Cesar" width="70" height="70"/></td>
+                        <td>Cesar Ernesto Vazquez Barragan</td>
+                        <td>260110398</td>
+                        <td>260110398@itsoeh.edu.mx</td>
+                        <td><a href="https://github.com/C3S4R-V4Z/my-page" target="_blank">Ver página</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/WilliamG.jpeg" alt="William" width="70" height="70"/></td>
+                        <td>William Gonzales Flores</td>
+                        <td>260110185</td>
+                        <td>260110185@itsoeh.edu.mx</td>
+                        <td><a href="https://260110185-cmd.github.io/mi-primera-pagina/" target="_blank">Ver página</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/Dulce.jpeg" alt="Dulce" width="70" height="70"/></td>
+                        <td>Dulce Anahi Chavez Cruz</td>
+                        <td>260110616</td>
+                        <td>260110616@itsoeh.edu.mx</td>
+                        <td><a href="https://260110616-creator.github.io/mi-repositorio/" target="_blank">Ver página</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/Oliver.jpeg" alt="Oliver" width="70" height="70"></td>
+                        <td>Oliver Amaury Cruz Sanchez</td>
+                        <td>260110193</td>
+                        <td>260110193@itsoeh.edu.mx</td>
+                        <td><a href="https://260110193-blip.github.io/olime/" target="_blank">Ver página</a></td>
+                    </tr>
+                    <tr>
+                        <td><img src="img/Vanessa.jpeg" alt="Vanessa" width="70" height="70"/></td>
+                        <td>Yetzarin Vanessa Peña Perez</td>
+                        <td>260110804</td>
+                        <td>260110804@itsoeh.edu.mx</td>
+                        <td><a href="https://vane-y.github.io/my-page/" target="_blank">Ver página</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-      <h3>4. Colaboración</h3>
-      <p>
-        El trabajo se coordinó mediante Git y GitHub repartiendo responsabilidades en <code>tareas.md</code> y trabajando en ramas separadas (como <code>estructura/base</code> y <code>web/metodologia</code>) para mantener orden en el código, la documentación y la presentación del equipo[cite: 1, 4, 6].
-      </p>
-    </section>
+        <!-- 6. RESULTADOS -->
+        <section id="resultados">
+            <h2>Análisis de Resultados</h2>
+            <ul>
+                <li><strong>Módulo Vectorial:</strong> El programa calculó distancias exactas utilizando <code>Math.sqrt</code> y <code>Math.pow</code>, manejando correctamente coordenadas positivas, negativas y decimales.</li>
+                <li><strong>Módulo Fiscal:</strong> La implementación de la tabla de verdad mediante <code>if-else</code> fue exitosa. Evaluó correctamente las tasas de 0%, 8% y 16%. Además, la validación implementada demostró ser robusta al rechazar entradas de datos inválidas.</li>
+            </ul>
+        </section>
 
-    <section id="integrantes">
-      <h2>Integrantes</h2>
-      <!-- T05 -->
-    </section>
+        <!-- 7. DOCUMENTACIÓN PROBLEMA 1 (CON 10 PRUEBAS) -->
+        <section id="doc-problema1">
+            <h2>Documentación: Problema 1</h2>
+            <h3>Cálculo de Distancia Geométrico-Vectorial</h3>
+            
+            <div class="info-box">
+                <h4>Descripción</h4>
+                <p>Programa en Java que calcula la distancia entre dos puntos en un plano cartesiano (P1 y P2) aplicando el Teorema de Pitágoras.</p>
+            </div>
 
-    <section id="resultados">
-      <h2>Análisis de resultados</h2>
-      <!-- T12 -->
-    </section>
+            <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <table class="test-table">
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>X1</th>
+                        <th>Y1</th>
+                        <th>X2</th>
+                        <th>Y2</th>
+                        <th>Incremento X</th>
+                        <th>Incremento Y</th>
+                        <th>Distancia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01</td><td>0</td><td>0</td><td>10</td><td>0</td><td>10</td><td>0</td><td>10.0</td></tr>
+                    <tr><td>02</td><td>2</td><td>2</td><td>5</td><td>6</td><td>3</td><td>4</td><td>5.0</td></tr>
+                    <tr><td>03</td><td>-5</td><td>-5</td><td>5</td><td>5</td><td>10</td><td>10</td><td>14.14</td></tr>
+                    <tr><td>04</td><td>100</td><td>200</td><td>400</td><td>600</td><td>300</td><td>400</td><td>500.0</td></tr>
+                    <tr><td>05</td><td>50</td><td>50</td><td>-50</td><td>-50</td><td>-100</td><td>-100</td><td>141.42</td></tr>
+                    <tr><td>06</td><td>0</td><td>0</td><td>1200</td><td>1600</td><td>1200</td><td>1600</td><td>2000.0</td></tr>
+                    <tr><td>07</td><td>15.5</td><td>20.5</td><td>18.5</td><td>24.5</td><td>3.0</td><td>4.0</td><td>5.0</td></tr>
+                    <tr><td>08</td><td>-10</td><td>10</td><td>10</td><td>-10</td><td>20</td><td>-20</td><td>28.28</td></tr>
+                    <tr><td>09</td><td>500</td><td>500</td><td>500</td><td>500</td><td>0</td><td>0</td><td>0.0</td></tr>
+                    <tr><td>10</td><td>2</td><td>3</td><td>8</td><td>11</td><td>6</td><td>8</td><td>10.0</td></tr>
+                </tbody>
+            </table>
 
-    <section id="conclusion">
-      <h2>Conclusión</h2>
-      <!-- T12 -->
-    </section>
-  </main>
+            <h3>Instrucciones de Ejecución</h3>
+            <div class="terminal">
+                <span class="prompt">$</span> javac Problema1.java<br>
+                <span class="prompt">$</span> java Problema1
+            </div>
+        </section>
+
+        <!-- 8. DOCUMENTACIÓN PROBLEMA 2 (CON 10 PRUEBAS) -->
+        <section id="doc-problema2">
+            <h2>Documentación: Problema 2</h2>
+            <h3>Cálculo de Impuesto en Equipo Educativo</h3>
+            
+            <div class="info-box">
+                <h4>Descripción</h4>
+                <p>Programa que calcula el impuesto aplicable (0%, 8%, 16%) evaluando si el comprador es estudiante (<code>p</code>) y si el equipo es educativo (<code>q</code>).</p>
+            </div>
+
+            <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <table class="test-table">
+                <thead>
+                    <tr>
+                        <th>N°</th>
+                        <th>Precio Base</th>
+                        <th>p (Estudiante)</th>
+                        <th>q (Equipo)</th>
+                        <th>Tasa</th>
+                        <th>Monto Impuesto</th>
+                        <th>Costo Final</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>01</td><td>$15,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$15,000.00</td></tr>
+                    <tr><td>02</td><td>$25,500.50</td><td>1</td><td>0</td><td>8%</td><td>$2,040.04</td><td>$27,540.54</td></tr>
+                    <tr><td>03</td><td>$8,000.00</td><td>0</td><td>1</td><td>8%</td><td>$640.00</td><td>$8,640.00</td></tr>
+                    <tr><td>04</td><td>$12,000.00</td><td>0</td><td>0</td><td>16%</td><td>$1,920.00</td><td>$13,920.00</td></tr>
+                    <tr><td>05</td><td>$35,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$35,000.00</td></tr>
+                    <tr><td>06</td><td>$45,999.99</td><td>0</td><td>0</td><td>16%</td><td>$7,360.00</td><td>$53,359.99</td></tr>
+                    <tr><td>07</td><td>$9,999.00</td><td>1</td><td>0</td><td>8%</td><td>$799.92</td><td>$10,798.92</td></tr>
+                    <tr><td>08</td><td>$18,750.50</td><td>0</td><td>1</td><td>8%</td><td>$1,500.04</td><td>$20,250.54</td></tr>
+                    <tr><td>09</td><td>$150,000.00</td><td>0</td><td>0</td><td>16%</td><td>$24,000.00</td><td>$174,000.00</td></tr>
+                    <tr><td>10</td><td>$5,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$5,000.00</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Instrucciones de Ejecución</h3>
+            <div class="terminal">
+                <span class="prompt">$</span> javac Problema2.java<br>
+                <span class="prompt">$</span> java Problema2
+            </div>
+        </section>
+
+        <!-- 9. CONCLUSIÓN -->
+        <section id="conclusion">
+            <h2>Conclusión</h2>
+            <p>El desarrollo de <em>SimuVector-TIC</em> permitió comprobar que la programación es una herramienta transversal. Se transformaron conceptos abstractos de Cálculo Diferencial y Matemáticas Discretas en soluciones informáticas reales. El uso de las 6 D's y la validación ética de los datos fortalecieron el pensamiento algorítmico, demostrando que un buen software resuelve problemas de manera transparente, robusta y con responsabilidad profesional.</p>
+        </section>
+
+    </main>
 </body>
 </html>
