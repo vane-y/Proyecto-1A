@@ -20,10 +20,6 @@
 
 ![Diapositiva 5](slides_webp/5.webp)
 
-## Diapositiva 6
-
-![Diapositiva 6](slides_webp/6.webp)
-
 ## Diapositiva 7
 
 ![Diapositiva 7](slides_webp/7.webp)

@@ -1,3 +1,5 @@
 # Metodologia - Proyecto Integrador Simu-Vector
 
-> Pendiente: Completa aqui los pasos de la metodologia o enlaza la diapositiva correspondiente desde `slides_webp/`.
+## Metodologia de 6Ds
+
+![Metodologia de 6Ds](slides_webp/6.webp)
