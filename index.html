@@ -4,140 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SimuVector-TIC | Proyecto Integrador</title>
-    <style>
-        /* --- VARIABLES Y DISEÑO GENERAL --- */
-        :root {
-            --primary-color: #1a365d;
-            --secondary-color: #2b6cb0;
-            --bg-color: #f4f6f9;
-            --text-color: #333;
-            --terminal-bg: #1e1e1e;
-            --terminal-green: #00ff00;
-            --terminal-blue: #569cd6;
-        }
-        html {
-            scroll-behavior: smooth; /* Deslizamiento suave al dar clic en las pestañas */
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: var(--text-color);
-            background-color: var(--bg-color);
-            margin: 0;
-            padding: 0;
-        }
-
-        /* --- BARRA DE NAVEGACIÓN (PESTAÑAS) --- */
-        nav {
-            background-color: var(--primary-color);
-            padding: 15px 20px;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            padding: 8px 15px;
-            border-radius: 5px;
-            transition: background 0.3s;
-        }
-        nav a:hover {
-            background-color: var(--secondary-color);
-        }
-
-        /* --- ENCABEZADO --- */
-        header {
-            background-color: var(--primary-color);
-            color: white;
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom: 5px solid var(--secondary-color);
-        }
-        header h1 { margin: 0; font-size: 2.5rem; }
-
-        /* --- CONTENIDO PRINCIPAL --- */
-        main {
-            max-width: 1000px;
-            margin: 30px auto;
-            padding: 0 20px;
-        }
-        section {
-            background-color: white;
-            padding: 30px;
-            margin-bottom: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-            scroll-margin-top: 80px; /* Evita que el menú tape el título al bajar */
-        }
-        h2 {
-            color: var(--secondary-color);
-            border-bottom: 2px solid var(--secondary-color);
-            padding-bottom: 10px;
-            margin-top: 0;
-        }
-        h3 { color: var(--primary-color); }
-        p, li { text-align: justify; }
-        code {
-            background-color: #edf2f7;
-            color: #d53f8c;
-            padding: 2px 6px;
-            border-radius: 4px;
-            font-family: 'Courier New', Courier, monospace;
-        }
-
-        /* --- TABLA DE INTEGRANTES --- */
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 20px;
-            font-size: 0.95rem;
-        }
-        th, td {
-            border: 1px solid #e2e8f0;
-            padding: 10px;
-            text-align: center;
-            vertical-align: middle;
-        }
-        th { background-color: var(--primary-color); color: white; }
-        tr:nth-child(even) { background-color: #f8fafc; }
-        img {
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid var(--secondary-color);
-        }
-        a { color: var(--secondary-color); text-decoration: none; font-weight: bold; }
-        a:hover { text-decoration: underline; }
-
-        /* --- TABLAS DE PRUEBAS MANUALES --- */
-        .test-table th { background-color: var(--secondary-color); }
-        .test-table td { text-align: center; }
-
-        /* --- BLOQUES DE CÓDIGO (TERMINAL) --- */
-        .info-box {
-            background-color: #f0f4f8;
-            border-left: 5px solid var(--secondary-color);
-            padding: 15px 20px;
-            border-radius: 4px;
-            margin-bottom: 20px;
-        }
-        .terminal {
-            background-color: var(--terminal-bg);
-            color: var(--terminal-green);
-            font-family: 'Courier New', Courier, monospace;
-            padding: 15px;
-            border-radius: 6px;
-            margin-bottom: 15px;
-            font-size: 1.1rem;
-        }
-        .prompt { color: var(--terminal-blue); font-weight: bold; }
-    </style>
+    <!-- Enlace al archivo CSS externo -->
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
@@ -170,31 +38,57 @@
         <!-- 2. OBJETIVO -->
         <section id="objetivo">
             <h2>Objetivo</h2>
-            <p>Desarrollar un software de consola en lenguaje Java donde se lleve a cabo la simulación de un sistema de cálculo geométrico-vectorial y un evaluador de impuestos tecnológicos, mediante la aplicación de fórmulas matemáticas para la distancia entre puntos, operaciones lógicas (AND, OR, NOT, XOR), tablas de verdad y estructuras de control selectivas (<code>if-else</code>), con la finalidad de automatizar la resolución de problemas reales de redes y reglas fiscales, fortaleciendo el pensamiento lógico-matemático y algorítmico.</p>
+            <p>Desarrollar un software de consola en lenguaje Java donde se lleve a cabo la simulación de un sistema de cálculo geométrico-vectorial y un evaluador de impuestos tecnológicos, mediante la aplicación de fórmulas matemáticas, operaciones lógicas (AND, OR, NOT, XOR), tablas de verdad y estructuras de control selectivas (<code>if-else</code>), para automatizar la resolución de problemas reales de redes y reglas fiscales, fortaleciendo el pensamiento lógico-matemático.</p>
         </section>
 
-        <!-- 3. PROBLEMÁTICA -->
+        <!-- 3. PROBLEMÁTICA (Extendida) -->
         <section id="problematica">
             <h2>Problemática</h2>
-            <p>En el contexto de las TIC, los estudiantes suelen aprender programación de forma aislada. Se identificaron dos problemas reales:</p>
-            <ul>
-                <li><strong>En redes y gráficos:</strong> Calcular la distancia exacta entre dos nodos (puntos) en un plano 2D de forma manual es propenso a errores.</li>
-                <li><strong>En comercio electrónico:</strong> Determinar manualmente si un comprador aplica para una exención de impuesto (0%), subsidio (8%) o tasa general (16%) basado en reglas fiscales lógicas, genera ineficiencia y falta de transparencia.</li>
-            </ul>
+            <p>En el contexto del primer semestre de la carrera de Ingeniería en TIC's, los estudiantes suelen enfrentarse a un aprendizaje fragmentado: se dominan conceptos teóricos de matemáticas, lógica y ética, pero rara vez se integran en un producto de software tangible. A partir de esta reflexión, se identificaron dos problemáticas específicas del entorno profesional que requerían una solución automatizada:</p>
+            
+            <h3>Problemática en Redes y Gráficos por Computadora</h3>
+            <p>En el diseño de infraestructuras de red, topologías y gráficos por computadora, es indispensable conocer con exactitud la distancia física o la magnitud de desplazamiento entre dos puntos (nodos) en un plano cartesiano. Cuando este cálculo se realiza de forma manual (usando calculadora o papel), se vuelve un proceso lento y propenso a errores humanos, especialmente al manejar coordenadas negativas o decimales. La falta de una herramienta automatizada que procese estas variaciones (Δx, Δy) representa un riesgo para la precisión de los proyectos técnicos.</p>
+            
+            <h3>Problemática en el Comercio Electrónico y Reglas Fiscales</h3>
+            <p>Por otro lado, en el ámbito del comercio electrónico de tecnología, las tiendas y los usuarios se enfrentan a la complejidad de las políticas fiscales y subsidios educativos. Determinar si un comprador debe pagar una tasa del 0% (exención), 8% (subvencionado) o 16% (general) requiere evaluar múltiples condiciones lógicas al mismo tiempo (¿es estudiante?, ¿el equipo es de catálogo educativo?). Hacer esta evaluación de forma manual en un sistema de ventas genera ineficiencia, falta de transparencia y posibles fraudes. Se requiere, por tanto, un sistema que automatice la toma de decisiones lógicas de forma exacta y segura.</p>
         </section>
 
         <!-- 4. METODOLOGÍA -->
         <section id="metodologia">
-            <h2>Metodología (6 D's)</h2>
-            <p>El desarrollo del proyecto se organizó aplicando el modelo de resolución de problemas de las 6 D's, integrando los contenidos del primer semestre:</p>
-            <h3>1D Descubrir y 2D Diseñar (Análisis)</h3>
-            <p>Se definieron las entradas, salidas y restricciones de cada módulo. En el geométrico se identificaron los puntos P1 y P2 para obtener incrementos y distancia mediante Pitágoras. En el financiero se formalizaron las proposiciones <code>p</code> y <code>q</code> (valores 1 y 0) bajo la restricción de usar solo variables y condicionales <code>if-else</code>.</p>
-            <h3>3D Desarrollar (Programación)</h3>
-            <p>La lógica se codificó en Java dentro de <code>Problema1</code> y <code>Problema2</code>. Se utilizó <code>Scanner</code> para capturar datos, funciones matemáticas (<code>Math.sqrt</code> y <code>Math.pow</code>) para el vector, y condicionales para validar entradas y determinar la tasa.</p>
-            <h3>4D Depurar y 5D Desplegar (Pruebas)</h3>
-            <p>Se compilaron y ejecutaron ambos programas contrastando los resultados en consola con los valores esperados. Se probaron combinaciones de coordenadas negativas, decimales y valores lógicos inválidos para detectar y corregir errores.</p>
-            <h3>6D Documentar (Colaboración)</h3>
-            <p>El trabajo se coordinó mediante Git y GitHub, repartiendo responsabilidades y trabajando en ramas separadas para mantener el orden en el código, la documentación y la presentación del equipo.</p>
+            <h2>Metodología (Modelo de las 6 D's)</h2>
+            <p>Para el desarrollo del proyecto integrador <em>SimuVector-TIC</em>, el equipo aplicó el modelo de resolución de problemas de las 6 D's. Esta metodología permitió estructurar el trabajo de forma secuencial, asegurando que cada paso estuviera fundamentado en los conocimientos adquiridos durante el primer semestre.</p>
+            
+            <h3>1. Descripción del Problema (1D)</h3>
+            <p>En esta primera etapa, el equipo se enfocó en el análisis del entorno y la identificación de necesidades reales en el área de las TIC. Se definieron dos problemáticas específicas:</p>
+            <ul>
+                <li><strong>Módulo Vectorial:</strong> La necesidad de calcular con precisión la distancia (magnitud) entre dos puntos o nodos en un plano cartesiano, un proceso fundamental en el diseño de redes y gráficos.</li>
+                <li><strong>Módulo Fiscal:</strong> La complejidad de determinar manualmente el impuesto aplicable (0%, 8% o 16%) para la compra de equipos tecnológicos, basado en si el comprador es estudiante y si el producto es de catálogo educativo.</li>
+            </ul>
+            <p>Se establecieron claramente las variables de entrada (coordenadas x, y y valores binarios 1, 0) y las salidas esperadas (incrementos, distancia y tasa de impuesto).</p>
+
+            <h3>2. Definición de la Solución (2D)</h3>
+            <p>Una vez identificado el problema, se procedió al modelado matemático y lógico. Aquí se integraron directamente los conocimientos de Cálculo Diferencial y Matemáticas Discretas:</p>
+            <ul>
+                <li>Para el vector, se definieron las fórmulas de variación o incrementos (Δx = x2 - x1 y Δy = y2 - y1) y la aplicación del Teorema de Pitágoras para obtener la distancia.</li>
+                <li>Para el sistema fiscal, se definieron las proposiciones lógicas <code>p</code> ("es estudiante") y <code>q</code> ("equipo educativo"), estableciendo las reglas de negocio que regirían el software (Exención total, impuesto subvencionado e impuesto general).</li>
+            </ul>
+
+            <h3>3. Diseño de la Solución (3D)</h3>
+            <p>En la fase de diseño, se creó la arquitectura lógica del software antes de codificar. Se elaboró una <strong>Tabla de Verdad</strong> para representar los cuatro escenarios posibles de las variables <code>p</code> y <code>q</code> (1-1, 1-0, 0-1, 0-0), asignando a cada uno su expresión lógica correspondiente (AND, XOR, NOR). Asimismo, se realizaron los <strong>diagramas de flujo</strong> de ambos programas, los cuales sirvieron como planos visuales para estructurar el orden de las operaciones y los condicionales.</p>
+
+            <h3>4. Desarrollo de la Solución (4D)</h3>
+            <p>En esta etapa, todo el diseño teórico se tradujo al lenguaje de programación <strong>Java</strong>, respetando estrictamente la restricción de no utilizar arreglos ni ciclos.</p>
+            <ul>
+                <li>Se implementó la clase <code>Scanner</code> para la captura de datos por teclado.</li>
+                <li>En el módulo vectorial, se utilizaron variables de tipo <code>double</code> y las funciones matemáticas nativas <code>Math.pow</code> (para potencias) y <code>Math.sqrt</code> (para raíces).</li>
+                <li>En el módulo fiscal, se utilizaron estructuras de control selectivas (<code>if-else</code> anidadas) y operadores lógicos para evaluar las condiciones. Además, se programó una validación de seguridad (<code>if p != 0 && p != 1</code>) para asegurar que el usuario solo ingresara datos válidos.</li>
+            </ul>
+
+            <h3>5. Depuración (5D)</h3>
+            <p>La etapa de depuración fue crucial para garantizar la fiabilidad del software. Se diseñó y ejecutó una <strong>tabla de pruebas manuales con 10 casos por cada módulo</strong>, incluyendo valores típicos, límites, números negativos y decimales. Se compararon los resultados calculados a mano con los obtenidos en la consola de Java. Gracias a estas pruebas, se corrigieron errores lógicos y se comprobó que el programa responde correctamente ante entradas inválidas, mostrando mensajes de error en lugar de fallar.</p>
+
+            <h3>6. Documentación (6D)</h3>
+            <p>Finalmente, se consolidó toda la evidencia del proyecto de manera formal. Se redactó un reporte técnico bajo <strong>normas APA</strong> (integrando Fundamentos de Investigación), se creó un <strong>repositorio en GitHub</strong> para versionar el código y alojar la página web, y se añadió una reflexión ética sobre la responsabilidad de crear software fiscal transparente que no altere datos. Esta etapa aseguró que el proyecto no solo funcionara, sino que fuera comprensible, ético y replicable.</p>
         </section>
 
         <!-- 5. INTEGRANTES -->
@@ -254,33 +148,29 @@
         <section id="resultados">
             <h2>Análisis de Resultados</h2>
             <ul>
-                <li><strong>Módulo Vectorial:</strong> El programa calculó distancias exactas utilizando <code>Math.sqrt</code> y <code>Math.pow</code>, manejando correctamente coordenadas positivas, negativas y decimales.</li>
-                <li><strong>Módulo Fiscal:</strong> La implementación de la tabla de verdad mediante <code>if-else</code> fue exitosa. Evaluó correctamente las tasas de 0%, 8% y 16%. Además, la validación implementada demostró ser robusta al rechazar entradas de datos inválidas.</li>
+                <li><strong>Módulo Vectorial:</strong> El programa calculó distancias exactas utilizando <code>Math.sqrt</code> y <code>Math.pow</code>, manejando correctamente coordenadas positivas, negativas y decimales, validando así la correcta implementación del Teorema de Pitágoras en Java.</li>
+                <li><strong>Módulo Fiscal:</strong> La implementación de la tabla de verdad mediante <code>if-else</code> fue exitosa. Evaluó correctamente las tasas de 0%, 8% y 16% en los cuatro escenarios lógicos. Además, la validación implementada demostró ser robusta al rechazar entradas de datos inválidas.</li>
             </ul>
         </section>
 
-        <!-- 7. DOCUMENTACIÓN PROBLEMA 1 (CON 10 PRUEBAS) -->
+        <!-- 7. DOCUMENTACIÓN PROBLEMA 1 (Extendida) -->
         <section id="doc-problema1">
-            <h2>Documentación: Problema 1</h2>
-            <h3>Cálculo de Distancia Geométrico-Vectorial</h3>
+            <h2>Documentación: Problema 1 (Módulo Vectorial)</h2>
+            <h3>Cálculo de Distancia y Magnitud Vectorial</h3>
             
             <div class="info-box">
-                <h4>Descripción</h4>
-                <p>Programa en Java que calcula la distancia entre dos puntos en un plano cartesiano (P1 y P2) aplicando el Teorema de Pitágoras.</p>
+                <h4>Descripción del Módulo</h4>
+                <p>Este programa en Java fue diseñado para calcular la variación de posición y la distancia resultante entre dos puntos en un plano 2D. El software solicita las coordenadas iniciales y finales (x1, y1, x2, y2) y mediante el uso de variables de tipo <code>double</code>, calcula los incrementos en los ejes y aplica el Teorema de Pitágoras para obtener la magnitud del vector. Esto simula el cálculo de distancias entre nodos en redes de telecomunicaciones.</p>
+                <p><strong>Entradas:</strong> 4 variables decimales (coordenadas).<br>
+                <strong>Salidas:</strong> El incremento en X, el incremento en Y y la distancia final.</p>
             </div>
 
             <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <p>Para validar la precisión del código, se diseñaron 10 casos de prueba manuales calculados previamente en papel. Se incluyeron números positivos, negativos, decimales y casos límite (como puntos idénticos).</p>
             <table class="test-table">
                 <thead>
                     <tr>
-                        <th>N°</th>
-                        <th>X1</th>
-                        <th>Y1</th>
-                        <th>X2</th>
-                        <th>Y2</th>
-                        <th>Incremento X</th>
-                        <th>Incremento Y</th>
-                        <th>Distancia</th>
+                        <th>N°</th><th>X1</th><th>Y1</th><th>X2</th><th>Y2</th><th>Incremento X</th><th>Incremento Y</th><th>Distancia</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -296,35 +186,35 @@
                     <tr><td>10</td><td>2</td><td>3</td><td>8</td><td>11</td><td>6</td><td>8</td><td>10.0</td></tr>
                 </tbody>
             </table>
+            <p>Los resultados obtenidos en la consola coincidieron al 100% con los cálculos manuales, demostrando que las funciones <code>Math.pow</code> y <code>Math.sqrt</code> fueron implementadas correctamente.</p>
 
             <h3>Instrucciones de Ejecución</h3>
+            <p>Para ejecutar este módulo, abre la terminal en la carpeta donde se encuentra el archivo fuente y escribe:</p>
             <div class="terminal">
                 <span class="prompt">$</span> javac Problema1.java<br>
                 <span class="prompt">$</span> java Problema1
             </div>
         </section>
 
-        <!-- 8. DOCUMENTACIÓN PROBLEMA 2 (CON 10 PRUEBAS) -->
+        <!-- 8. DOCUMENTACIÓN PROBLEMA 2 (Extendida) -->
         <section id="doc-problema2">
-            <h2>Documentación: Problema 2</h2>
-            <h3>Cálculo de Impuesto en Equipo Educativo</h3>
+            <h2>Documentación: Problema 2 (Módulo Fiscal)</h2>
+            <h3>Evaluador de Impuestos mediante Lógica Proposicional</h3>
             
             <div class="info-box">
-                <h4>Descripción</h4>
-                <p>Programa que calcula el impuesto aplicable (0%, 8%, 16%) evaluando si el comprador es estudiante (<code>p</code>) y si el equipo es educativo (<code>q</code>).</p>
+                <h4>Descripción del Módulo</h4>
+                <p>Este software automatiza el cálculo del impuesto a pagar por un equipo de cómputo, aplicando reglas fiscales predefinidas mediante operadores lógicos. El sistema recibe el precio base y evalúa dos proposiciones: <code>p</code> (si el comprador es estudiante) y <code>q</code> (si el equipo es educativo). Utiliza estructuras <code>if-else</code> y operadores lógicos (AND, XOR) para determinar si aplica la tasa del 0%, 8% o 16%, calculando finalmente el monto del impuesto y el total a pagar.</p>
+                <p><strong>Entradas:</strong> Precio base (double), p (int: 0 o 1), q (int: 0 o 1).<br>
+                <strong>Salidas:</strong> Tasa aplicada (%), monto del impuesto y costo final.</p>
+                <p><strong>Validación:</strong> El programa incluye un candado de seguridad: si el usuario ingresa un número distinto a 0 o 1 en las variables lógicas, el software detiene la ejecución y muestra un mensaje de error para evitar cálculos fiscales erróneos.</p>
             </div>
 
             <h3>Pruebas Manuales (Depuración - 10 corridas)</h3>
+            <p>Se evaluaron los 4 escenarios lógicos de la tabla de verdad, incluyendo precios con decimales y cifras grandes, además de casos de error para probar la robustez del sistema.</p>
             <table class="test-table">
                 <thead>
                     <tr>
-                        <th>N°</th>
-                        <th>Precio Base</th>
-                        <th>p (Estudiante)</th>
-                        <th>q (Equipo)</th>
-                        <th>Tasa</th>
-                        <th>Monto Impuesto</th>
-                        <th>Costo Final</th>
+                        <th>N°</th><th>Precio Base</th><th>p (Estudiante)</th><th>q (Equipo)</th><th>Tasa</th><th>Monto Impuesto</th><th>Costo Final</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -337,23 +227,20 @@
                     <tr><td>07</td><td>$9,999.00</td><td>1</td><td>0</td><td>8%</td><td>$799.92</td><td>$10,798.92</td></tr>
                     <tr><td>08</td><td>$18,750.50</td><td>0</td><td>1</td><td>8%</td><td>$1,500.04</td><td>$20,250.54</td></tr>
                     <tr><td>09</td><td>$150,000.00</td><td>0</td><td>0</td><td>16%</td><td>$24,000.00</td><td>$174,000.00</td></tr>
-                    <tr><td>10</td><td>$5,000.00</td><td>1</td><td>1</td><td>0%</td><td>$0.00</td><td>$5,000.00</td></tr>
+                    <tr><td>10 (Error)</td><td>$5,000.00</td><td>5</td><td>0</td><td colspan="3">Error: escribe solo 1 o 0</td></tr>
                 </tbody>
             </table>
+            <p>Las pruebas confirmaron que el programa aplica las tasas correctamente y que el candado de validación funciona, impidiendo que datos basura afecten el resultado fiscal.</p>
 
             <h3>Instrucciones de Ejecución</h3>
+            <p>Para ejecutar este módulo, abre la terminal en la carpeta del archivo fuente y escribe:</p>
             <div class="terminal">
                 <span class="prompt">$</span> javac Problema2.java<br>
                 <span class="prompt">$</span> java Problema2
             </div>
         </section>
 
-        <!-- 9. CONCLUSIÓN -->
+        <!-- 9. CONCLUSIÓN (Extendida) -->
         <section id="conclusion">
             <h2>Conclusión</h2>
-            <p>El desarrollo de <em>SimuVector-TIC</em> permitió comprobar que la programación es una herramienta transversal. Se transformaron conceptos abstractos de Cálculo Diferencial y Matemáticas Discretas en soluciones informáticas reales. El uso de las 6 D's y la validación ética de los datos fortalecieron el pensamiento algorítmico, demostrando que un buen software resuelve problemas de manera transparente, robusta y con responsabilidad profesional.</p>
-        </section>
-
-    </main>
-</body>
-</html>
+            <p>El desarrollo del proyecto integrador <em>SimuVector-TIC</em> representó un ejercicio académico de gran valor que nos permitió comprobar, de manera práctica, que la programación es una herramienta transversal capaz de conectar todas las áreas de nuestra formación como ingenieros. A lo largo de este semestre, logramos
