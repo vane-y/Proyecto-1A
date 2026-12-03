@@ -22,9 +22,9 @@
 
 ## Información adicional
 
-URL de la página web: Pendiente
+URL de la página web: 
 
-Responsable de publicación: Pendiente 
+Responsable de publicación: Dulce Anahi Chavez Cruz
 
-Distribución de turnos de exposición: Pendiente
+Distribución de turnos de exposición: Yetzarin Vanessa Peña Perez
                            
