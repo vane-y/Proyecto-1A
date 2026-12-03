@@ -19,10 +19,12 @@
 | T15 | docs/portada-repo | Dulce | 260110616-creator | Cesar  | integrado |  |
 | T16 | revision/final | Vane | Vane-y | Vane  | integrado |  |
 
+
 ## Información adicional
 
 URL de la página web: Pendiente
 
-Responsable de publicación: Pendiente
+Responsable de publicación: Pendiente 
 
 Distribución de turnos de exposición: Pendiente
+                           
