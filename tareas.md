@@ -14,7 +14,7 @@
 | T10 | docs/problema-2 | Dulce | 260110616-creator | Cesar | integrado | — |
 | T11 | pruebas/problema-2 | Cesar | C3S4R-V4Z | Vanessa| integrado | — |
 integrado| T13 | web/estilos | William | 260110785-cmd | William | integrado | — |
-| T14 | docs/presentacion | Oliver | 260110193-blip | Oliver | integrado | — |
+| T14 | docs/presentacion | Oliver | 260110193-blip | Oliver | integrado | [—](https://github.com/vane-y/Proyecto-1A/blob/web/integrantes/presentacion/Blue%20White%20Minimalist%20Modern%20Geometric%20Thesis%20Defense%20Presentation.pdf) |
 | T15 | docs/portada-repo | Dulce | 260110616-creator | Dulce | integrado | — |
 | T16 | revision/final | Vane | Vane-y | Cesar | integrado | — |
 
