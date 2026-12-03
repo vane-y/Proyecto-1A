@@ -12,7 +12,7 @@
 | T08 | pruebas/problema-1 | William | 260110785-cmd | Oliver | integrado | — |
 | T09 | java/problema-2 | Oliver | 260110193-blip | Dulce | integrado | [—](https://github.com/vane-y/Proyecto-1A/commit/365013708788324264cfbd2d9d3154404151aafb) |
 | T10 | docs/problema-2 | Dulce | 260110616-creator | Cesar | integrado | — |
-| T11 | pruebas/problema-2 | Cesar | C3S4R-V4Z | Vanessa| integrado | — |
+| T11 | pruebas/problema-2 | Cesar | C3S4R-V4Z | Vanessa| integrado | [—](https://github.com/vane-y/Proyecto-1A/commit/7810322ac81aec3ccda0d47315a6690962dc9007) |
 | T12 | web/resultados | Vanessa | Vane-y | Vanessa| integrado | — |
 | T13 | web/estilos | William | 260110785-cmd | William | integrado | — |
 | T14 | docs/presentacion | Oliver | 260110193-blip | Oliver | integrado | [—](https://github.com/vane-y/Proyecto-1A/blob/web/integrantes/presentacion/Blue%20White%20Minimalist%20Modern%20Geometric%20Thesis%20Defense%20Presentation.pdf) |
