@@ -21,15 +21,3 @@ A continuación se presentan los 10 casos de prueba manuales definidos para vali
 ### Conclusión de las Pruebas
 Las diez pruebas realizadas permitieron comprobar el correcto funcionamiento del programa. Los resultados obtenidos coincidieron exactamente con los cálculos manuales esperados, demostrando que la implementación de las fórmulas matemáticas (Teorema de Pitágoras) y el uso de variables tipo `double` son precisos. Asimismo, el programa demostró ser capaz de manejar valores positivos, negativos, decimales y casos con puntos iguales cumpliendo satisfactoriamente con los objetivos del proyecto.
 
-### Evidencias de Ejecución
-
-![Prueba 1](../../../img/pruebas/p1-prueba1.png)
-![Prueba 2](../../../img/pruebas/p1-prueba2.png)
-![Prueba 3](../../../img/pruebas/p1-prueba3.png)
-![Prueba 4](../../../img/pruebas/p1-prueba4.png)
-![Prueba 5](../../../img/pruebas/p1-prueba5.png)
-![Prueba 6](../../../img/pruebas/p1-prueba6.png)
-![Prueba 7](../../../img/pruebas/p1-prueba7.png)
-![Prueba 8](../../../img/pruebas/p1-prueba8.png)
-![Prueba 9](../../../img/pruebas/p1-prueba9.png)
-![Prueba 10](../../../img/pruebas/p1-prueba10.png)s
