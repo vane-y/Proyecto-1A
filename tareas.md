@@ -2,7 +2,7 @@
 
 | ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | Enlace PR |
 |---|---|---|---|---|---|---|
-| T01 | organizacion/asignaciones | Cesar| C3S4R-V4Z | Vane | integrado | |
+| T01 | organizacion/asignaciones | Cesar| C3S4R-V4Z | Vane | integrado |[ver PR](https://github.com/vane-y/Proyecto-1A/pull/5) |
 | T02 | estructura/base | Vane | Vane-y | William | integrado | [Ver PR](https://github.com/vane-y/Proyecto-1A/pull/4) |
 | T03 | web/planteamiento | William | 260110785-cmd | Oliver | integrado |   |
 | T04 | web/metodologia | Oliver | 260110193-blip | Dulce | integrado |[Ver PR](https://github.com/vane-y/Proyecto-1A/pull/5) |
