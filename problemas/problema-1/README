@@ -59,3 +59,4 @@ Salida real del programa:
     Distancia entre P1 y P2: 7691.497773515897
 
 ## Pruebas
+Los diez casos de prueba, con su cálculo manual y la comparación de resultados, están en [pruebas/casos-prueba.md](pruebas/casos-prueba.md).
