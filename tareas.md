@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | T01 | organizacion/asignaciones | Cesar| C3S4R-V4Z | Vane | integrado | |
 | T02 | estructura/base | Vane | Vane-y | William | integrado | [Ver PR](https://github.com/vane-y/Proyecto-1A/pull/4) |
-| T03 | web/planteamiento | William | 260110785-cmd | Oliver | integrado |  |
+| T03 | web/planteamiento | William | 260110785-cmd | Oliver | integrado | [Ver PR](https://github.com/vane-y/Proyecto-1A/pull/5)  |
 | T04 | web/metodologia | Oliver | 260110193-blip | Dulce | integrado |[Ver PR] (https://github.com/vane-y/Proyecto-1A/pull/5) |
 | T05 | web/integrantes | Dulce | 260110616-creator |  Cesar | integrado | [Ver PR](https://github.com/vane-y/Proyecto-1A/pull/12) |
 | T06 | java/problema-1 | Cesar | C3S4R-V4Z | Vane  | integrado | [Ver PR](https://github.com/vane-y/Proyecto-1A/pull/17) |
