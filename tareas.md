@@ -24,7 +24,7 @@
 
 URL de la página web: Pendiente
 
-Responsable de publicación: Pendiente 
+Responsable de publicación:  Dulce
 
-Distribución de turnos de exposición: Pendiente
+Distribución de turnos de exposición: 5min
                            
