@@ -7,7 +7,7 @@
 | T03 | web/planteamiento | William | 260110785-cmd | Oliver | integrado| — |
 | T04 | web/metodologia | Oliver | 260110193-blip | Dulce | integrado | — |
 | T05 | web/integrantes | Dulce | 260110616-creator | Cesar | integrado | — |
-| T06 | java/problema-1 | Cesar | C3S4R-V4Z |Vanessa | integrado | ( |
+| T06 | java/problema-1 | Cesar | C3S4R-V4Z |Vanessa | integrado | https://github.com/vane-y/Proyecto-1A/commit/a2adafec09b183680ab8d3ef239b190d9e6f767f|
 | T07 | docs/problema-1 | Vane | Vane-y | William| integrado | — |
 | T08 | pruebas/problema-1 | William | 260110785-cmd | Oliver | integrado | — |
 | T09 | java/problema-2 | Oliver | 260110193-blip | Dulce | integrado | — |
