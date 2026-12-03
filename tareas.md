@@ -7,7 +7,7 @@
 | T03 | web/planteamiento | William | 260110785-cmd | Oliver | integrado | — |
 | T04 | web/metodologia | Oliver | 260110193-blip | Dulce | integrado | — |
 | T05 | web/integrantes | Dulce | 260110616-creator |  Cesar | integrado | — |
-| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Vane  | integrado | — |
+| T06 | java/problema-1 | Cesar | C3S4R-V4Z | Vane  | integrado | https://github.com/vane-y/Proyecto-1A/blob/cesar-t11-correccion-work/problemas/problema-1/src/Problema1.java |
 | T07 | docs/problema-1 | Vane | Vane-y | William  | integrado | |https://github.com/vane-y/Proyecto-1A/tree/cesar-t11-correccion-work/img/resultados
 | T08 | pruebas/problema-1 | William | 260110785-cmd | Oliver  | integrado | — |
 | T09 | java/problema-2 | Oliver | 260110193-blip | Dulce  | integrado | — |
