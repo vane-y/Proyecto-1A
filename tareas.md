@@ -22,7 +22,7 @@
 
 ## Información adicional
 
-URL de la página web: 
+URL de la página web: https://vane-y.github.io/Proyecto-1A/
 
 Responsable de publicación: Dulce Anahi Chavez Cruz
 
